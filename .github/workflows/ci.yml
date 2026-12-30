@@ -71,8 +71,7 @@ jobs:
           name: couverture
           path: target/site/jacoco/
 
-
-deploy-recette:
+  deploy-recette:
     needs: package
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
