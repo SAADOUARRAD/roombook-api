@@ -85,7 +85,7 @@ jobs:
       - name: Lancer l'application
         run: java -jar roombook-api-1.0.0-SNAPSHOT.jar
 
-docker:
+  docker:
     needs: package
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
